@@ -7,6 +7,6 @@ GIT Install
 Docker Installer
 
 1. Clone the repo with the command or download the project
-Clone: git clone https://github.com/dibene/TallerDeProyecto2.git
+* git clone https://github.com/dibene/TallerDeProyecto2.git
 
 2. Initialize Docker in your pc.
