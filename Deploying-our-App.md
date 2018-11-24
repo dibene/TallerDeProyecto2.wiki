@@ -6,27 +6,33 @@ Is required install Git & Docker to proceed.
 
 [Docker Installer](https://tuleap-documentation.readthedocs.io/en/latest/developer-guide/quick-start/install-docker.html)
 
-1. Clone the repo with the command or download the project
+**1**. Clone the repo with the command or download the project
     * Clone: ```git clone https://github.com/dibene/TallerDeProyecto2.git```
-2. Initialize Docker in your pc.
+**2**. Initialize Docker in your pc.
 
-![Starting Docker on mac ](https://github.com/dibene/TallerDeProyecto2/blob/master/Pictures-Wiki/Deploying%20Img-1.png)
+![Starting Docker on mac ](https://github.com/dibene/TallerDeProyecto2/blob/master/Pictures-Wiki/Img-Docker.png)
 
-3. Open a terminal in the root directory
+**3**. Open a terminal in the root directory
     * Build and run the containers
         * ```docker-compose up -d```
         * That's all to start the database server, phpmyadmin and the python server. You can check it through the command ```docker ps``` and you could see the containers up. Also, you can enter in http://localhost:8080 and you have to see the welcome page of phpmyadmin.
     * Check the project in http://localhost:8888
 
 ## Starting App from Docker
-![Starting App fromTerminal](https://github.com/dibene/TallerDeProyecto2/blob/master/Pictures-Wiki/Deploying%20Img-2.png)
+![Starting App fromTerminal](https://github.com/dibene/TallerDeProyecto2/blob/master/Pictures-Wiki/Img-Docker%20Compose%20Up%20.png)
 
-NOTE: If you want to close the docker container, run the following command: `docker-compose kill`
+**NOTE 1**: If you want to close the docker container, run the following command: `docker-compose kill`
 
 Result:
 
-![Closing App from terminal](https://github.com/dibene/TallerDeProyecto2/blob/master/Pictures-Wiki/Deploying%20Img-3.png)
+![Closing App from terminal](https://github.com/dibene/TallerDeProyecto2/blob/master/Pictures-Wiki/Img-Docker%20Compose%20Kill.png)
 
-4. Thats it, we had our app run localy, just open a browser and redirect to http://localhost:8888/
+**NOTE 2**: If this is the first time you run docker-compose up, the images of the containers will be installed:
 
-![Running IoT in Transport](https://github.com/dibene/TallerDeProyecto2/blob/master/Pictures-Wiki/Deploying%20Img-4.png)
+Result:
+
+![Install images of the containers](https://github.com/dibene/TallerDeProyecto2/blob/master/Pictures-Wiki/Img-Install%20Contenedores.png)
+
+**4**. Thats it, we had our app run locally, just open a browser and redirect to http://localhost:8888/
+
+![Running IoT in Transport](https://github.com/dibene/TallerDeProyecto2/blob/master/Pictures-Wiki/Img-Deploying%20Web.png)
